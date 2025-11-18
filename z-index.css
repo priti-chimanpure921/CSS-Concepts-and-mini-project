@@ -1,0 +1,21 @@
+.box{
+    height: 100px;
+    width: 100px;
+    border: 1px solid black;
+}
+
+.one{
+    background-color: palevioletred;
+    position: relative;
+    z-index: 1;
+}
+
+.two{
+    background-color: blueviolet;
+    position: relative;
+    bottom: 50px;
+}
+
+.three{
+    background-color: aquamarine;
+}

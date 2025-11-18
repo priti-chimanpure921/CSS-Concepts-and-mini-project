@@ -1,0 +1,35 @@
+h1{
+    background-color: yellowgreen;
+}
+
+@media (width:400px){
+    h1{
+        background-color: red;
+        color: white;
+    }
+    div{
+        height: 100px;
+        width: 100px;
+        background-color: blue;
+    }
+}
+
+@media (min-width : 400px){
+    h1{
+        background-color: aquamarine;
+    }
+}
+
+@media (max-width : 400px){
+    h1{
+        background-color: blueviolet;
+    }
+}
+
+@media(min-width:400px) and (max-width:500px)
+{
+    h1{
+        background-color: gold;
+        color: black;
+    }
+}

@@ -1,0 +1,39 @@
+.box{
+    height: 200px;
+    width: 300px;
+    border: 2px solid black;
+    background-color: pink;
+    margin: 20px;
+    /* animation-name: CSS_Animation;
+    animation-duration: 2s;
+    animation-timing-function:ease-in ;
+    animation-delay: 0;
+    animation-iteration-count: 5;
+    animation-direction: normal; */
+
+    animation : CSS_Animation 2s ease-in-out 0s 3 normal ;
+}
+
+@keyframes CSS_Animation {
+    from{
+        font-size: 20px;
+    }
+    to{
+        font-size: 40px;
+    }
+}
+
+.colorBox{
+    height: 100px;
+    width: 200px;
+    border: 1px solid black;
+    background-color: pink;
+    margin: 20px;
+    animation : color_change 2s ease-in 0s 2 normal ;
+}
+
+@keyframes color_change {
+    0%{ background-color: pink;}
+    50%{ background-color: red;}
+    100%{ background-color: green;}
+}
